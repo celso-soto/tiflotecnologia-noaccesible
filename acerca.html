@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+	<meta charset="UTF-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<!--Título de la página en la barra de título del navegador-->
+	<title>Acerca del desarrollador - Form no accesible</title>
+	<meta name="description" content="Información general y de contacto sobre el desarrollador del sitio.">
+	<meta name="author" content="Celso Soto">
+	<!--Vinculación al framework Bootstrap versión 5.3.3-->
+	<link href="css/bootstrap.min.css" rel="stylesheet">
+	<!--Vinculación al icono de la página-->
+	<link rel="shortcut icon" href="images/logo_accesibilidad.ico" type="image/x-icon">
+</head>
+
+<body>
+	<!--Encabezado de la página con logo y nombre del sitio-->
+	<header class="container bg-light fs-5 py-3 shadow-sm rounded">
+		<div class="row align-items-center">
+			<!-- Columna para la imagen del logo -->
+			<div class="col-2 text-center">
+				<img src="images/logo_accesibilidad.png" alt="Logo de accesibilidad" class="img-fluid">
+			</div>
+			<!-- Columna para el título -->
+			<div class="col-10">
+				<p class="fw-bold text-primary">Recursos Tiflotécnicos</p>
+			</div>
+		</div>
+		<!-- Contenedor para la barra de navegación -->
+		<nav class="navbar navbar-expand-lg navbar-light bg-body mt-3 fs-6 rounded shadow-sm"
+			aria-label="Menú de navegación">
+			<div class="container-fluid">
+				<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNav"
+					aria-controls="menuNav" aria-expanded="false" aria-label="Mostrar menú">
+					<span class="navbar-toggler-icon"></span></button>
+				<div class="collapse navbar-collapse" id="menuNav">
+					<ul class="navbar-nav mx-auto">
+						<li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+						<li class="nav-item"><a class="nav-link" href="software.html">Recursos de software</a></li>
+						<li class="nav-item"><a class="nav-link" href="hardware.html">Recursos de hardware</a></li>
+						<li class="nav-item"><a class="nav-link" href="sistemas_operativos.html">Sistemas Operativos</a>
+						</li>
+						<li class="nav-item"><a class="nav-link" href="cuestionario.html">Evalúa tu conocimiento</a>
+						</li>
+						<li class="nav-item"><a class="nav-link" href="recomendaciones.html">Recomendaciones para
+								contenidos</a></li>
+						<!--<li class="nav-item"><a class="nav-link" href="#contenido_relacionado">Otros recursos</a></li>-->
+						<li class="nav-item active" aria-current="page"><a class="nav-link text-primary fw-bold"
+								href="acerca.html">Acerca de</a></li>
+					</ul>
+				</div>
+			</div>
+		</nav>
+	</header>
+	<hr class="my-4 border-primary">
+
+	<!-- Contenedor del cuerpo de la página -->
+	<div class="container my-4">
+		<div class="row">
+			<!--Contenido principal-->
+			<main
+				class="order-0 order-md-1 col-xxl-10 col-xl-9 col-lg-8 col-md-7 col-sm col bg-white text-dark p-4 rounded shadow-sm">
+				<h1 class="h2 text-center text-primary">Sobre el desarrollador</h1>
+				<img src="images/celso_coral.jpg"
+					alt="Celso Soto, es de tez morena, cabello castaño oscuro corto y viste una camisa color coral"
+					class="img-fluid rounded d-block mx-auto my-3" width="240">
+				<p>Celso Soto es técnico en informática y vive con baja visión severa debido a retinosis
+					pigmentaria.</p>
+				<p>Trabaja como consultor y tester independiente de accesibilidad digital e instructor particular de
+					personas con discapacidad visual en el área de TIC, cuenta con más de 18 años de experiencia en
+					alfabetización digital, capacitación para el empleo, pruebas de software, sitios web y contenidos
+					digitales.</p>
+				<p>Actualmente es editor de accesibilidad y columnista en el portal de noticias sobre inclusión y
+					discapacidad <a href="https://www.yotambien.mx/" target="_blank"
+						aria-label="Yo también, abre en una nueva pestaña">Yo También</a>.</p>
+				<!-- Sección de contacto -->
+				<section>
+					<h2 class="h3 text-secondary">Contacto</h2>
+					<p>Para comentarios, dudas o colaboraciones, envía un mensaje mediante el siguiente formulario.</p>
+
+					<!--Formulario donde no se relacionan las etiquetas id-->
+					<form action="#" method="post">
+						<div class="mb-3">
+							<label class="form-label">Nombre completo</label>
+							<input type="text" class="form-control" id="nombre" name="nombre" required>
+						</div>
+						<div class="mb-3">
+							<label class="form-label">Correo electrónico</label>
+							<input type="email" class="form-control" id="mail" name="mail" required>
+						</div>
+						<div class="mb-3">
+							<label class="form-label">Mensaje</label>
+							<textarea class="form-control" id="mensaje" name="mensaje" cols="50" rows="10"></textarea>
+						</div>
+						<!--El siguiente botón no tiene funcionalidad-->
+						<button type="submit" class="btn btn-primary">Enviar mensaje</button>
+					</form>
+				</section>
+			</main>
+
+			<!-- Región de recursos adicionales -->
+			<aside class="order-1 order-md-0 col-xxl-2 col-xl-3 col-lg-4 col-md-5 col-sm col bg-light text-black">
+				<h3 class="h4 text-center text-dark" id="contenido_relacionado">Otros recursos</h3>
+				<p>Para ampliar tus conocimientos sobre tiflotecnología, en esta sección ofrecemos algunos enlaces a
+					sitios de referencia.</p>
+				<!-- Lista de enlaces a sitios externos que se abren en una nueva pestaña del navegador-->
+				<dl>
+					<dt>
+						<a href="https://es.wikipedia.org/wiki/Tiflotecnolog%C3%ADa" target="_blank" class="text-info"
+							aria-label="Tiflotecnología en Wikipedia, se abre en una nueva pestaña">Tiflotecnología
+							en Wikipedia</a>
+					</dt>
+					<dd>Artículo de Wikipedia con información muy completa sobre tiflotecnología.</dd>
+					<dt>
+						<a href="https://nvda.es/" target="_blank" class="text-info"
+							aria-label="NVDA en español, se abre en una nueva pestaña">NVDA en español</a>
+					</dt>
+					<dd>Sitio en español dedicado al lector de pantalla de código abierto más popular para Windows.
+					</dd>
+					<dt>
+						<a href="https://www.once.es/" target="_blank" class="text-info"
+							aria-label="Organización Nacional de Ciegos Españoles, se abre en una nueva pestaña">Organización
+							Nacional de Ciegos Españoles</a>
+					</dt>
+					<dd>Portal de la ONCE con amplia cantidad de información y recursos educativos para pcd visual.
+					</dd>
+				</dl>
+			</aside>
+		</div>
+	</div>
+	<hr class="my-4 border-primary">
+
+	<!-- Pie de página -->
+	<footer class="container bg-light text-center py-3 mt-4 shadow-sm rounded">
+		<p class="mb-2">Desarrollado por Celso Soto.</p>
+		<p>Síguelo en:</p>
+		<div>
+			<a href="https://x.com/celso_soto" target="_blank">
+				<img src="images/icon-x.png" alt="X de Celso Soto" width="40px" class="me-3"></a>
+			<a href="https://www.linkedin.com/in/celso-soto/" target="_blank">
+				<img src="images/icon-linkedin.png" alt="linkedIn de celso Soto" width="40px" class="ms-3"></a>
+		</div>
+	</footer>
+</body>
+
+</html>

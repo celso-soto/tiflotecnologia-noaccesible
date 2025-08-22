@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+	<meta charset="UTF-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<!--Título de la página en la barra de título del navegador-->
+	<title>Evaluación de conocimientos - Img no decorativa</title>
+	<meta name="description" content="Cuestionario para evaluar cuanto sabes de tiflotecnología.">
+	<meta name="author" content="Celso Soto">
+	<!--Vinculación al framework Bootstrap versión 5.3.3-->
+	<link href="css/bootstrap.min.css" rel="stylesheet">
+	<!--Vinculación al icono de la página-->
+	<link rel="shortcut icon" href="images/logo_accesibilidad.ico" type="image/x-icon">
+</head>
+
+<body>
+	<!--Encabezado de la página con logo y nombre del sitio-->
+	<header class="container bg-light fs-5 py-3 shadow-sm rounded">
+		<div class="row align-items-center">
+			<!-- Columna para la imagen del logo -->
+			<div class="col-2 text-center">
+				<img src="images/logo_accesibilidad.png" alt="Logo de accesibilidad" class="img-fluid">
+			</div>
+			<!-- Columna para el título -->
+			<div class="col-10">
+				<p class="fw-bold text-primary">Recursos Tiflotécnicos</p>
+			</div>
+		</div>
+		<!-- Contenedor para la barra de navegación -->
+		<nav class="navbar navbar-expand-lg navbar-light bg-body mt-3 fs-6 rounded shadow-sm"
+			aria-label="Menú de navegación">
+			<div class="container-fluid">
+				<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNav"
+					aria-controls="menuNav" aria-expanded="false" aria-label="Mostrar menú">
+					<span class="navbar-toggler-icon"></span></button>
+				<div class="collapse navbar-collapse" id="menuNav">
+					<ul class="navbar-nav mx-auto">
+						<li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+						<li class="nav-item"><a class="nav-link" href="software.html">Recursos de software</a></li>
+						<li class="nav-item"><a class="nav-link" href="hardware.html">Recursos de hardware</a></li>
+						<li class="nav-item"><a class="nav-link" href="sistemas_operativos.html">Sistemas Operativos</a>
+						</li>
+						<li class="nav-item active" aria-current="page"><a class="nav-link text-primary fw-bold"
+								href="cuestionario.html">Evalúa tu conocimiento</a>
+						</li>
+						<li class="nav-item"><a class="nav-link" href="recomendaciones.html">Recomendaciones para
+								contenidos</a></li>
+						<!--<li class="nav-item"><a class="nav-link" href="#contenido_relacionado">Otros recursos</a></li>-->
+						<li class="nav-item"><a class="nav-link" href="acerca.html">Acerca de</a></li>
+					</ul>
+				</div>
+			</div>
+		</nav>
+	</header>
+	<hr class="my-4 border-primary">
+
+	<!-- Contenedor del cuerpo de la página -->
+	<div class="container my-4">
+		<div class="row">
+			<main
+				class="order-0 order-md-1 col-xxl-10 col-xl-9 col-lg-8 col-md-7 col-sm col bg-white text-dark p-4 rounded shadow-sm">
+				<div class="row justify-content-center align-items-center mb-4">
+					<div class="col-2">
+						<!--La siguiente imagen debería marcarse como decorativa pero se le pone texto alternativo para que sea leída por los lectores de pantalla-->
+						<img src="images/cuestionario.jpg" alt="Una mano sosteniendo un bolígrafo está escribiendo en un portapapeles con una hoja de papel." class="img-fluid rounded-circle"
+							width="120">
+					</div>
+					<div class="col-10">
+						<h1 class="h2 text-center text-primary">Cuestionario sobre tiflotecnología</h1>
+					</div>
+				</div>
+				<p>Una vez que has navegado por todas las secciones de este minisitio, estás listo para poner a prueba
+					tus conocimientos sobre tecnologías de asistencia para personas con discapacidad visual.</p>
+				<p>Selecciona la opción que responde correctamente a las siguientes preguntas.</p>
+				<form action="#" method="post">
+					<fieldset class="mb-4">
+						<legend>1. ¿A qué personas beneficia la tiflotecnología?</legend>
+						<div class="form-check">
+							<input class="form-check-input" type="radio" id="ciegas" name="tipo_persona">
+							<label class="form-check-label" for="ciegas">Con ceguera total</label>
+						</div>
+						<div class="form-check">
+							<input class="form-check-input" type="radio" id="baja_vision" name="tipo_persona">
+							<label class="form-check-label" for="baja_vision">Con baja visión</label>
+						</div>
+						<div class="form-check">
+							<input class="form-check-input" type="radio" id="pcd_visual" name="tipo_persona">
+							<label class="form-check-label" for="pcd_visual">Con discapacidad visual</label>
+						</div>
+						<div class="form-check">
+							<input class="form-check-input" type="radio" id="sordociegas" name="tipo_persona">
+							<label class="form-check-label" for="sordociegas">Con sordoceguera</label>
+						</div>
+					</fieldset>
+					<fieldset class="mb-4">
+						<legend>2. ¿Cuáles son los dos grupos en los que se dividen las herramientas
+							tiflotécnicas?</legend>
+						<div class="form-check">
+							<input class="form-check-input" type="radio" id="software_hardware" name="tipoherramienta">
+							<label class="form-check-label" for="software_hardware">software y hardware</label>
+						</div>
+						<div class="form-check">
+							<input class="form-check-input" type="radio" id="lectores_ampliadores"
+								name="tipoherramienta">
+							<label class="form-check-label" for="lectores_ampliadores">Lectores y Ampliadores</label>
+						</div>
+						<div class="form-check">
+							<input class="form-check-input" type="radio" id="lupas_braille" name="tipoherramienta">
+							<label class="form-check-label" for="lupas_braille">Lupas y líneas Braille</label>
+						</div>
+					</fieldset>
+					<fieldset class="mb-4">
+						<legend>3. Selecciona los recursos tiflotécnicos de software.</legend>
+						<div class="form-check">
+							<input class="form-check-input" type="checkbox" id="linea_braille" name="linea_braille">
+							<label class="form-check-label" for="linea_braille">Línea braille</label>
+						</div>
+						<div class="form-check">
+							<input class="form-check-input" type="checkbox" id="ocr" name="ocr">
+							<label class="form-check-label" for="ocr">Reconocimiento de texto</label>
+						</div>
+						<div class="form-check">
+							<input class="form-check-input" type="checkbox" id="lector_pantalla" name="lector_pantalla">
+							<label class="form-check-label" for="lector_pantalla">Lector de pantalla</label>
+						</div>
+						<div class="form-check">
+							<input class="form-check-input" type="checkbox" id="lupa_elect" name="lupa_elect">
+							<label class="form-check-label" for="lupa_elect">Lupa electrónica</label>
+						</div>
+					</fieldset>
+					<fieldset class="mb-4">
+						<legend>4. Selecciona los recursos tiflotécnicos de hardware.</legend>
+						<div class="form-check">
+							<input class="form-check-input" type="checkbox" id="impresora_braille"
+								name="impresora_braille">
+							<label class="form-check-label" for="impresora_braille">Impresora braille</label>
+						</div>
+						<div class="form-check">
+							<input class="form-check-input" type="checkbox" id="lector_documentos"
+								name="lector_documentos">
+							<label class="form-check-label" for="lector_documentos">Lector de documentos</label>
+						</div>
+						<div class="form-check">
+							<input class="form-check-input" type="checkbox" id="magnificador_pantalla"
+								name="magnificador_pantalla">
+							<label class="form-check-label" for="magnificador_pantalla">Magnificador de pantalla</label>
+						</div>
+						<div class="form-check">
+							<input class="form-check-input" type="checkbox" id="anotador_braille"
+								name="anotador_braille">
+							<label class="form-check-label" for="anotador_braille">Anotador braille</label>
+						</div>
+					</fieldset>
+					<div class="mb-4">
+						<label for="lector_windows">5. Indica el nombre de un lector de pantalla para Windows.</label>
+						<input type="text" id="lector_windows" name="lector_windows" class="form-control mt-2"
+							placeholder="Escribe aquí">
+					</div>
+					<p>Para revisar tus respuestas, activa el siguiente botón.</p>
+					<div class="text-center mt-4">
+						<!--El siguiente enlace es el único en todo el minisitio que vincula a las respuestas-->
+						<a href="respuestas.html" class="btn btn-primary" role="button">Mostrar respuestas correctas</a>
+					</div>
+				</form>
+			</main>
+
+			<!-- Región de recursos adicionales -->
+			<aside class="order-1 order-md-0 col-xxl-2 col-xl-3 col-lg-4 col-md-5 col-sm col bg-light text-black">
+				<h3 class="h4 text-center text-dark" id="contenido_relacionado">Otros recursos</h3>
+				<p>Para ampliar tus conocimientos sobre tiflotecnología, en esta sección ofrecemos algunos enlaces a
+					sitios de referencia.</p>
+				<!-- Lista de enlaces a sitios externos que se abren en una nueva pestaña del navegador-->
+				<dl>
+					<dt>
+						<a href="https://es.wikipedia.org/wiki/Tiflotecnolog%C3%ADa" target="_blank" class="text-info"
+							aria-label="Tiflotecnología en Wikipedia, se abre en una nueva pestaña">Tiflotecnología
+							en Wikipedia</a>
+					</dt>
+					<dd>Artículo de Wikipedia con información muy completa sobre tiflotecnología.</dd>
+					<dt>
+						<a href="https://nvda.es/" target="_blank" class="text-info"
+							aria-label="NVDA en español, se abre en una nueva pestaña">NVDA en español</a>
+					</dt>
+					<dd>Sitio en español dedicado al lector de pantalla de código abierto más popular para Windows.
+					</dd>
+					<dt>
+						<a href="https://www.once.es/" target="_blank" class="text-info"
+							aria-label="Organización Nacional de Ciegos Españoles, se abre en una nueva pestaña">Organización
+							Nacional de Ciegos Españoles</a>
+					</dt>
+					<dd>Portal de la ONCE con amplia cantidad de información y recursos educativos para pcd visual.
+					</dd>
+				</dl>
+			</aside>
+		</div>
+	</div>
+	<hr class="my-4 border-primary">
+
+	<!-- Pie de página -->
+	<footer class="container bg-light text-center py-3 mt-4 shadow-sm rounded">
+		<p class="mb-2">Desarrollado por Celso Soto.</p>
+		<p>Síguelo en:</p>
+		<div>
+			<a href="https://x.com/celso_soto" target="_blank">
+				<img src="images/icon-x.png" alt="X de Celso Soto" width="40px" class="me-3"></a>
+			<a href="https://www.linkedin.com/in/celso-soto/" target="_blank">
+				<img src="images/icon-linkedin.png" alt="linkedIn de celso Soto" width="40px" class="ms-3"></a>
+		</div>
+	</footer>
+</body>
+
+</html>

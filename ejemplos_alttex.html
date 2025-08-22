@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!--Título de la página en la barra de título del navegador-->
+    <title>Consejos para describir imágenes</title>
+    <meta name="description" content="Recomendaciones y ejemplos de textos alternativos.">
+    <!--Vinculación al framework Bootstrap versión 5.3.3-->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <!--Vinculación al icono de la página-->
+    <link rel="shortcut icon" href="images/logo_accesibilidad.ico" type="image/x-icon">
+    <style>
+        .descripcion,
+        .imagen {
+            display: none;
+        }
+    </style>
+</head>
+
+<body class="bg-light">
+    <!--Encabezado de la página con logo y nombre del sitio-->
+    <header class="container bg-light fs-5 py-3 shadow-sm rounded">
+        <div class="row align-items-center">
+            <!-- Columna para la imagen del logo -->
+            <div class="col-2 text-center">
+                <img src="images/logo_accesibilidad.png" alt="Logo de accesibilidad" class="img-fluid">
+            </div>
+            <!-- Columna para el título -->
+            <div class="col-10">
+                <p class="fw-bold text-primary">Recursos Tiflotécnicos</p>
+            </div>
+        </div>
+        <!-- Contenedor para la barra de navegación -->
+        <nav class="navbar navbar-expand-lg navbar-light bg-body mt-3 fs-6 rounded shadow-sm"
+            aria-label="Menú de navegación">
+            <div class="container-fluid">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNav"
+                    aria-controls="menuNav" aria-expanded="false" aria-label="Mostrar menú">
+                    <span class="navbar-toggler-icon"></span></button>
+                <div class="collapse navbar-collapse" id="menuNav">
+                    <ul class="navbar-nav mx-auto">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                        <li class="nav-item"><a class="nav-link" href="software.html">Recursos de software</a></li>
+                        <li class="nav-item"><a class="nav-link" href="hardware.html">Recursos de hardware</a></li>
+                        <li class="nav-item"><a class="nav-link" href="sistemas_operativos.html">Sistemas Operativos</a>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="cuestionario.html">Evalúa tu conocimiento</a>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="recomendaciones.html">Recomendaciones para
+                                contenidos</a></li>
+                        <li class="nav-item"><a class="nav-link" href="acerca.html">Acerca de</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <hr class="my-4 border-primary">
+
+    <!-- Contenedor del cuerpo de la página -->
+    <main class="container my-4 bg-white p-4 rounded shadow-sm">
+        <h1 class="h2 text-center text-primary">Recomendaciones para describir imágenes</h1>
+        <p>Las imágenes son una forma habitual de comunicación en todo tipo de contenidos y plataformas, de ahí la
+            importancia de que sean accesibles para las personas que no pueden verlas, ya sea por discapacidad visual o
+            por limitaciones tecnológicas.</p>
+        <p>Para que desarrolles descripciones funcionales y accesibles de las imágenes, te compartimos los siguientes
+            consejos y buenas prácticas.</p>
+        <ul class="list-group list-group-flush">
+            <li class="list-group-item">Proporciona una descripción clara y concisa del contenido de la imagen.</li>
+            <li class="list-group-item">Incluye información relevante que no se pueda inferir fácilmente.</li>
+            <li class="list-group-item">Si la imagen contiene información textual que no aparece en el contenido
+                adyacente, inclúyelo en la descripción.</li>
+            <li class="list-group-item">Evita describir detalles innecesarios o que no aporten significado.</li>
+            <li class="list-group-item">Si la imagen es decorativa, usa <code>alt=""</code> o marca la imagen como
+                decorativa.</li>
+            <li class="list-group-item">Para gráficos o diagramas complejos, proporciona una descripción detallada en el
+                texto adyacente.</li>
+            <li class="list-group-item">Identifica las palabras clave de la imagen y utiliza las que sean pertinentes
+                para mejorar el SEO.</li>
+        </ul>
+
+        <!-- Sección de Ejemplos -->
+        <section class="bg-white text-dark p-4 rounded shadow-sm mt-4">
+            <h2 class="h3 text-center text-secondary">Ejemplos de Textos Alternativos</h2>
+
+            <!-- Ejemplo 1 -->
+            <div class="row align-items-center my-3">
+                <div class="col-md-6 text-center">
+                    <p id="texto1">Escudo Nacional Mexicano</p>
+                    <button class="btn btn-secondary" onclick="mostrarImagen(1)">Mostrar imagen 1</button>
+                    <img id="imagen1" src="images/escudo_nacional.jpg" class="img-fluid rounded img-thumbnail imagen"
+                        alt="Escudo Nacional">
+                </div>
+                <div class="col-md-6" aria-live="polite">
+                    <button class="btn btn-primary me-2" onclick="mostrarDescripcion(1, 1)">Mostrar descripción
+                        1</button>
+                    <button class="btn btn-primary" onclick="mostrarDescripcion(1, 2)">Mostrar descripción 2</button>
+                    <p id="desc1" class="descripcion border rounded p-2 mt-2 bg-light"></p>
+                </div>
+            </div>
+            <hr class="my-4 border-primary">
+
+            <!-- Ejemplo 2 -->
+            <div class="row align-items-center my-3">
+                <div class="col-md-6 text-center">
+                    <p id="texto2">Mujer con sombrero</p>
+                    <button class="btn btn-secondary" onclick="mostrarImagen(2)">Mostrar imagen 2</button>
+                    <img id="imagen2" src="images/retrato_mujer-sombrero.jpg"
+                        class="img-fluid rounded img-thumbnail imagen" alt="Mujer con sombrero">
+                </div>
+                <div class="col-md-6" aria-live="polite">
+                    <button class="btn btn-primary me-2" onclick="mostrarDescripcion(2, 1)">Mostrar descripción
+                        1</button>
+                    <button class="btn btn-primary" onclick="mostrarDescripcion(2, 2)">Mostrar descripción 2</button>
+                    <p id="desc2" class="descripcion border rounded p-2 mt-2 bg-light"></p>
+                </div>
+            </div>
+            <hr class="my-4 border-primary">
+
+            <!-- Ejemplo 3 -->
+            <div class="row align-items-center my-3">
+                <div class="col-md-6 text-center">
+                    <p id="texto3">Jugador de fútbol en estadio</p>
+                    <button class="btn btn-secondary" onclick="mostrarImagen(3)">Mostrar imagen 3</button>
+                    <img id="imagen3" src="images/jugador_en estadio.jpg" class="img-fluid rounded img-thumbnail imagen"
+                        alt="Jugador de fútbol en estadio">
+                </div>
+                <div class="col-md-6" aria-live="polite">
+                    <button class="btn btn-primary me-2" onclick="mostrarDescripcion(3, 1)">Mostrar descripción
+                        1</button>
+                    <button class="btn btn-primary" onclick="mostrarDescripcion(3, 2)">Mostrar descripción 2</button>
+                    <p id="desc3" class="descripcion border rounded p-2 mt-2 bg-light"></p>
+                </div>
+            </div>
+            <hr class="my-4 border-primary">
+
+            <!-- Ejemplo 4 -->
+            <div class="row align-items-center my-3">
+                <div class="col-md-6 text-center">
+                    <p id="texto4">INE inaccesible</p>
+                    <button class="btn btn-secondary" onclick="mostrarImagen(4)">Mostrar imagen 4</button>
+                    <img id="imagen4" src="images/Diseño_INE_inaccesible.jpg"
+                        class="img-fluid rounded img-thumbnail imagen" alt="INE inaccesible">
+                </div>
+                <div class="col-md-6" aria-live="polite">
+                    <button class="btn btn-primary me-2" onclick="mostrarDescripcion(4, 1)">Mostrar descripción
+                        1</button>
+                    <button class="btn btn-primary" onclick="mostrarDescripcion(4, 2)">Mostrar descripción 2</button>
+                    <p id="desc4" class="descripcion border rounded p-2 mt-2 bg-light"></p>
+                </div>
+            </div>
+            <hr class="my-4 border-primary">
+
+            <!-- Ejemplo 5 -->
+            <div class="row align-items-center my-3">
+                <div class="col-md-6 text-center">
+                    <p id="texto5">Portada de Temporada de huracanes</p>
+                    <button class="btn btn-secondary" onclick="mostrarImagen(5)">Mostrar imagen 5</button>
+                    <img id="imagen5" src="images/portada_temporada_de_Huracanes.jpg"
+                        class="img-fluid rounded img-thumbnail imagen" alt="Portada de Temporada de huracanes">
+                </div>
+                <div class="col-md-6" aria-live="polite">
+                    <button class="b    tn btn-primary me-2" onclick="mostrarDescripcion(5, 1)">Mostrar descripción
+                        1</button>
+                    <button class="btn btn-primary" onclick="mostrarDescripcion(5, 2)">Mostrar descripción 2</button>
+                    <p id="desc5" class="descripcion border rounded p-2 mt-2 bg-light"></p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <hr class="my-4 border-primary">
+
+    <!-- Pie de página -->
+    <footer class="container bg-light text-center py-3 mt-4 shadow-sm rounded">
+        <p class="mb-2">Desarrollado por Celso Soto.</p>
+        <p>Síguelo en:</p>
+        <div>
+            <a href="https://x.com/celso_soto" target="_blank">
+                <img src="images/icon-x.png" alt="X de Celso Soto" width="40px" class="me-3"></a>
+            <a href="https://www.linkedin.com/in/celso-soto/" target="_blank">
+                <img src="images/icon-linkedin.png" alt="linkedIn de celso Soto" width="40px" class="ms-3"></a>
+        </div>
+    </footer>
+
+    <script>
+        // Función para mostrar las descripciones al activar el botón correspondiente
+        function mostrarDescripcion(id, opcion) {
+            // Ocultar todas las descripciones antes de mostrar la seleccionada
+            document.querySelectorAll(".descripcion").forEach(desc => desc.style.display = "none");
+            // Declaración de todas las descripciones a utilizar
+            const descripciones = {
+                1: {
+                    1: "En la portada de un código o ley: Escudo Nacional Mexicano.",
+                    2: "En un documento sobre el significado del escudo nacional: Un águila real posada sobre un nopal, devorando una serpiente."
+                },
+                2: {
+                    1: "Sin contexto: Retrato en blanco y negro de una mujer joven con un sombrero de ala ancha.",
+                    2: "Suponiendo un nombre y un puesto: Retrato en blanco y negro de Rosario Álvarez (Directora de la organización IAP) usando un sombrero de ala ancha."
+                },
+                3: {
+                    1: "Sin contexto: Jugador de fútbol disparando a gol en un estadio.",
+                    2: "Suponiendo un contexto: Diego Armando Maradona disparando a golen el estadio Monumental de Buenos Aires."
+                },
+                4: {
+                    1: "Descripción genérica: Diseño del símbolo universal de discapacidad junto al logotipo del INE, ambos están cruzados por una gran x roja, al fondo una boleta electoral con logotipos de varios partidos políticos.",
+                    2: "En un artículo sobre accesibilidad en procesos electorales: Ilustración del símbolo universal de discapacidad junto al logotipo del INE, ambos están cruzados por una x denotando inaccesibilidad en un proceso electoral."
+                },
+                5: {
+                    1: "Descripción genérica: Portada del libro “Temporada de huracanes” de Fernanda Melchor.",
+                    2: "Conociendo lo que el ilustrador quiso transmitir: Ilustración de un atardecer lúgubre con arbustos y árboles secos, angulosos y cortantes que contrastan con el cielo todavía iluminado en el Horizonte. Al frente de la escena se observa una cabaña y en su interior un resplandor naranja cual si fuera el fuego del infierno del cual emerge la figura negra de una bruja."
+                }
+            };
+
+            document.querySelectorAll(".descripcion").forEach(desc => desc.style.display = "none");
+
+            let desc = document.getElementById("desc" + id);
+            desc.innerHTML = descripciones[id][opcion];
+            desc.style.display = "block";
+        }
+
+        // Función para mostrar la imagen y ocultar su texto alternativo
+        function mostrarImagen(id) {
+            document.getElementById("texto" + id).style.display = "none";
+            document.getElementById("imagen" + id).style.display = "block";
+            event.target.style.display = "none";
+        }
+    </script>
+
+</body>
+
+</html>
